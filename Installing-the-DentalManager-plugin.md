@@ -14,11 +14,11 @@
 
     **Application type**: Choose "Executable file"
 
-    **Executable file name**: Click "Browse", then select the ExpressDentalManagerPLugin.exe file in the location you chose in step 2.
+    **Executable file name**: Click "Browse", then select the ExpressDentalManagerPlugin.exe file in the location you chose in step 2.
 
     **Executable parameter**: Choose "Order folder"
 
-    **Icon**: See the instructions on the ControlPanel page and browse to an icon of your choice.
+    **Icon**: See the instructions on the ControlPanel page and browse to [FCExpressLogo.png](https://github.com/the-toothfairy/ExpressTools/FCExpressLogo.png) or another icon of your choice.
 
 5. Save and exit Control Panel.
 
