@@ -18,9 +18,8 @@
 
     **Executable parameter**: Choose "Order folder"
 
-    **Icon**: See the instructions on the ControlPanel page and browse to [FCExpressLogo.png](https://github.com/the-toothfairy/ExpressTools/FCExpressLogo.png) or another icon of your choice.
+    **Icon**: See the instructions on the ControlPanel page and browse to [FCExpressLogo.png](https://github.com/the-toothfairy/ExpressTools/blob/master/FCExpressLogo.png) or another icon of your choice.
 
 5. Save and exit Control Panel.
-
 
  
