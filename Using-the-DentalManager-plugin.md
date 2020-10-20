@@ -1,11 +1,19 @@
-1. In DentalManager, select an order you want to upload to Express (you can only select one order at a time).
+### Single orders: getting status info and uploading 
+
+1. In DentalManager, select an order. 
 
 2. In the top part of the DentalManager window, click on the button with the icon that you chose during installation.
 
-3. For the first upload, you will be prompted for your user name and password. These are the same as for the Express web site. If you choose "remember me", you will not be prompted again for subsequent uploads within some period of time.
+3. For the first use, you will be prompted for your user name and password. These are the same as for the Express web site. If you choose "remember me", you will not be prompted again for subsequent uploads within some period of time.
 
-4. The upload starts automatically. Your default preferences (contacts, occlusion) will be used for the design.
+4. If the order was uploaded before, its status will be displayed. If it is newly designed, you can go directly to the review page. -- If the order is not yet on Express, you can upload it. You can either press the button or check the option to upload qualifying orders automatically. Your default preferences (contacts, occlusion) will be used for the design.
 
-5. Optional hint: for easier tracking, you can reset the status of the order to "Checked out". To do so, in DentalManager, right-click on the order you just uploaded, choose "Reset", then "Checked out"
+5. Optional hint: for easier tracking, you can synchronize the status in DentalManager with that on Express. An order uploaded to Express can be set to "Checked out" in DentalManager. To do so, in DentalManager, right-click on the order you just uploaded, choose "Reset", then "Checked out". An order finished in Express can analogously be set to "Designed" in DentalManager. 
 
-If you want to log out, i.e., reset any "remember me" flag of step 3, you can click on "ExpressDentalManagerPlugin.exe" in the directory you installed it, then click logout in the dialog that comes up.
+### Batch upload
+
+If you press the "Batch upload" button in the plugin, you will be taken to another dialog. This dialog lets you automatically upload all qualifying, newly created orders in one go. The software will automatically detect any orders you have uploaded before and not upload them again. As with the single-order mode, your default preferences (contacts, occlusion) will be used for the design. 
+
+For faster execution, set a time limit to only consider cases created within, e.g., the last 24 hours.
+
+Hint: If you start the plugin from your Windows Start menu (ExpressDentalManagerPlugin.exe), you will be taken directly to the batch upload dialog.
