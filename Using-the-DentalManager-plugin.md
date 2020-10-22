@@ -16,4 +16,4 @@ If you press the "Batch upload" button in the plugin, you will be taken to anoth
 
 For faster execution, set a time limit to only consider cases created within, e.g., the last 24 hours.
 
-Hint: If you start the plugin from your Windows Start menu (ExpressDentalManagerPlugin.exe), you will be taken directly to the batch upload dialog.
+Hint: If you start the plugin from your Windows Start menu or from the shortcut created by the installer on your desktop (Express Batch Upload), you will be taken directly to the batch upload dialog. You need not even open DentalSystem.
