@@ -1,4 +1,4 @@
-1. To get the plugin, you can either download and run the installer (ExpressToolsSetup.msi) or build everything yourself from the files in this repository. The installation will be into the directory "c:\3Shape Configuration\DentalSystem\Dental System Control Panel" (assuming your DentalSystem is installed on the "c:\" drive, otherwise replace the drive name).
+1. To get the plugin, download and run the installer (ExpressToolsSetup.msi). By default, the installation will be into the directory "c:\3Shape Configuration\DentalSystem\Dental System Control Panel" (assuming your DentalSystem is installed on the "c:\" drive, otherwise replace the drive name). If you are a developer and have a C# development environment such as Visual Studio, you can also build everything yourself from the files in this repository.
 
 2. Open the DentalSystem Control Panel. In the section "DentalManager", click on "3rd party applications". On the page, click "Add". 
 
@@ -12,11 +12,11 @@
 
     **Application type**: Choose "Executable file"
 
-    **Executable file name**: Click "Browse", then select the ExpressDentalManagerPlugin.exe file in the location you chose in step 2.
+    **Executable file name**: Click "Browse", then select the ExpressDentalManagerPlugin.exe file in the directory you chose to install in (by default, "c:\3Shape Configuration\DentalSystem\Dental System Control Panel").
 
     **Executable parameter**: Choose "Order folder"
 
-    **Icon**: You can download the icon [FCExpressLogo.png](https://github.com/the-toothfairy/ExpressTools/blob/master/FCExpressLogo.png). Then follow the instructions on the ControlPanel page and browse to the download location. You can also choose another icon.
+    **Icon**: You can download the icon [FCExpressLogo.png](https://github.com/the-toothfairy/ExpressTools/blob/master/FCExpressLogo.png). Then follow the instructions on the ControlPanel page and browse to the download location. You can also choose another icon. Note: You must choose some icon for the plugin to show in DentalManager. 
 
 4. Save and exit Control Panel.
 
